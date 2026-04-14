@@ -16,4 +16,8 @@ export class LessonsService {
         },
         ];
     }
+
+    findOne(id: number) {
+        return this.findAll().find((lesson) => lesson.id === id);
+    }
 }
