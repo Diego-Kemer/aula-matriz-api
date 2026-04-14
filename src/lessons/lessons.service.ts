@@ -1,4 +1,5 @@
 import { Injectable, NotFoundException } from '@nestjs/common';
+import { CreateLessonDto } from './dto/create-lesson.dto';
 
 @Injectable()
 export class LessonsService {
@@ -24,5 +25,14 @@ export class LessonsService {
             throw new NotFoundException('Lesson not found')
         }
         return lesson;
+    }
+
+    create(createLessonDto: CreateLessonDto){
+        const newLesson = {
+            id: Date.now(),
+            ...createLessonDto,
+        };
+
+        return newLesson
     }
 }

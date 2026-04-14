@@ -1,5 +1,6 @@
-import { Controller, Get, Param, ParseIntPipe } from '@nestjs/common';
+import { Body, Controller, Get, Param, ParseIntPipe, Post } from '@nestjs/common';
 import { LessonsService } from './lessons.service';
+import { CreateLessonDto } from './dto/create-lesson.dto';
 
 @Controller('lessons')
 export class LessonsController {
@@ -13,5 +14,10 @@ export class LessonsController {
     @Get(':id')
     findOne(@Param('id', ParseIntPipe) id: number){
         return this.lessonsService.findOne(id)
+    }
+
+    @Post()
+        create(@Body() createLessonDto: CreateLessonDto) {
+        return this.lessonsService.create(createLessonDto);
     }
 }
