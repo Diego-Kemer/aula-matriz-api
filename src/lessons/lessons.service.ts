@@ -1,4 +1,4 @@
-import { Injectable } from '@nestjs/common';
+import { Injectable, NotFoundException } from '@nestjs/common';
 
 @Injectable()
 export class LessonsService {
@@ -18,6 +18,11 @@ export class LessonsService {
     }
 
     findOne(id: number) {
-        return this.findAll().find((lesson) => lesson.id === id);
+        const lesson = this.findAll().find((lesson) => lesson.id === id);
+
+        if(!lesson){
+            throw new NotFoundException('Lesson not found')
+        }
+        return lesson;
     }
 }
