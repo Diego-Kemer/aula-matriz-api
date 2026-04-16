@@ -1,38 +1,31 @@
 import { Injectable, NotFoundException } from '@nestjs/common';
 import { CreateLessonDto } from './dto/create-lesson.dto';
+import { PrismaService } from 'src/prisma/prisma.service';
 
 @Injectable()
 export class LessonsService {
-    findAll() {
-        return [
-        {
-            id: 1,
-            theme: 'Borges y el fantástico',
-            course: '3ro A',
-        },
-        {
-            id: 2,
-            theme: 'Walsh y la crónica',
-            course: '6to',
-        },
-        ];
+    constructor(private readonly prisma: PrismaService){}
+    async findAll() {
+    return this.prisma.lesson.findMany({
+      orderBy: { createdAt: 'desc' },
+    });
+  }
+
+  async findOne(id: number) {
+    const lesson = await this.prisma.lesson.findUnique({
+      where: { id },
+    });
+
+    if (!lesson) {
+      throw new NotFoundException('Lesson not found');
     }
 
-    findOne(id: number) {
-        const lesson = this.findAll().find((lesson) => lesson.id === id);
+    return lesson;
+  }
 
-        if(!lesson){
-            throw new NotFoundException('Lesson not found')
-        }
-        return lesson;
-    }
-
-    create(createLessonDto: CreateLessonDto){
-        const newLesson = {
-            id: Date.now(),
-            ...createLessonDto,
-        };
-
-        return newLesson
-    }
+  async create(createLessonDto: CreateLessonDto) {
+    return this.prisma.lesson.create({
+      data: createLessonDto,
+    });
+  }
 }
