@@ -4,7 +4,7 @@ import { PrismaService } from 'src/prisma/prisma.service';
 
 @Injectable()
 export class LessonsService {
-    constructor(private readonly prisma: PrismaService){}
+    constructor(private prisma: PrismaService){}
     async findAll() {
     return this.prisma.lesson.findMany({
       orderBy: { createdAt: 'desc' },
