@@ -14,9 +14,19 @@ datasource db {
 }
 
 model Lesson {
-  id        Int      @id @default(autoincrement())
-  theme     String
-  course    String
-  createdAt DateTime @default(now())
-  updatedAt DateTime @updatedAt
+  id         Int      @id @default(autoincrement())
+  theme      String
+  subject    String
+  course     String
+  duration   String
+  rationale  String
+  objectives String
+  activities String
+  resources  String
+  assessment String
+  notes      String
+  status     String   @default("draft")
+
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
 }

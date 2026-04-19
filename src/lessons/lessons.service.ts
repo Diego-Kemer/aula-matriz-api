@@ -28,7 +28,19 @@ export class LessonsService {
 
   async create(createLessonDto: CreateLessonDto) {
     return this.prisma.lesson.create({
-      data: createLessonDto,
+      data: {
+        theme: createLessonDto.theme,
+        subject: createLessonDto.subject,
+        course: createLessonDto.course,
+        duration: createLessonDto.duration,
+        rationale: createLessonDto.rationale,
+        objectives: createLessonDto.objectives,
+        activities: createLessonDto.activities,
+        resources: createLessonDto.resources,
+        assessment: createLessonDto.assessment,
+        notes: createLessonDto.notes,
+        status: createLessonDto.status ?? 'draft'
+      }
     });
   }
 

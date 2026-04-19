@@ -37,7 +37,16 @@ export type LessonSumAggregateOutputType = {
 export type LessonMinAggregateOutputType = {
   id: number | null
   theme: string | null
+  subject: string | null
   course: string | null
+  duration: string | null
+  rationale: string | null
+  objectives: string | null
+  activities: string | null
+  resources: string | null
+  assessment: string | null
+  notes: string | null
+  status: string | null
   createdAt: Date | null
   updatedAt: Date | null
 }
@@ -45,7 +54,16 @@ export type LessonMinAggregateOutputType = {
 export type LessonMaxAggregateOutputType = {
   id: number | null
   theme: string | null
+  subject: string | null
   course: string | null
+  duration: string | null
+  rationale: string | null
+  objectives: string | null
+  activities: string | null
+  resources: string | null
+  assessment: string | null
+  notes: string | null
+  status: string | null
   createdAt: Date | null
   updatedAt: Date | null
 }
@@ -53,7 +71,16 @@ export type LessonMaxAggregateOutputType = {
 export type LessonCountAggregateOutputType = {
   id: number
   theme: number
+  subject: number
   course: number
+  duration: number
+  rationale: number
+  objectives: number
+  activities: number
+  resources: number
+  assessment: number
+  notes: number
+  status: number
   createdAt: number
   updatedAt: number
   _all: number
@@ -71,7 +98,16 @@ export type LessonSumAggregateInputType = {
 export type LessonMinAggregateInputType = {
   id?: true
   theme?: true
+  subject?: true
   course?: true
+  duration?: true
+  rationale?: true
+  objectives?: true
+  activities?: true
+  resources?: true
+  assessment?: true
+  notes?: true
+  status?: true
   createdAt?: true
   updatedAt?: true
 }
@@ -79,7 +115,16 @@ export type LessonMinAggregateInputType = {
 export type LessonMaxAggregateInputType = {
   id?: true
   theme?: true
+  subject?: true
   course?: true
+  duration?: true
+  rationale?: true
+  objectives?: true
+  activities?: true
+  resources?: true
+  assessment?: true
+  notes?: true
+  status?: true
   createdAt?: true
   updatedAt?: true
 }
@@ -87,7 +132,16 @@ export type LessonMaxAggregateInputType = {
 export type LessonCountAggregateInputType = {
   id?: true
   theme?: true
+  subject?: true
   course?: true
+  duration?: true
+  rationale?: true
+  objectives?: true
+  activities?: true
+  resources?: true
+  assessment?: true
+  notes?: true
+  status?: true
   createdAt?: true
   updatedAt?: true
   _all?: true
@@ -182,7 +236,16 @@ export type LessonGroupByArgs<ExtArgs extends runtime.Types.Extensions.InternalA
 export type LessonGroupByOutputType = {
   id: number
   theme: string
+  subject: string
   course: string
+  duration: string
+  rationale: string
+  objectives: string
+  activities: string
+  resources: string
+  assessment: string
+  notes: string
+  status: string
   createdAt: Date
   updatedAt: Date
   _count: LessonCountAggregateOutputType | null
@@ -213,7 +276,16 @@ export type LessonWhereInput = {
   NOT?: Prisma.LessonWhereInput | Prisma.LessonWhereInput[]
   id?: Prisma.IntFilter<"Lesson"> | number
   theme?: Prisma.StringFilter<"Lesson"> | string
+  subject?: Prisma.StringFilter<"Lesson"> | string
   course?: Prisma.StringFilter<"Lesson"> | string
+  duration?: Prisma.StringFilter<"Lesson"> | string
+  rationale?: Prisma.StringFilter<"Lesson"> | string
+  objectives?: Prisma.StringFilter<"Lesson"> | string
+  activities?: Prisma.StringFilter<"Lesson"> | string
+  resources?: Prisma.StringFilter<"Lesson"> | string
+  assessment?: Prisma.StringFilter<"Lesson"> | string
+  notes?: Prisma.StringFilter<"Lesson"> | string
+  status?: Prisma.StringFilter<"Lesson"> | string
   createdAt?: Prisma.DateTimeFilter<"Lesson"> | Date | string
   updatedAt?: Prisma.DateTimeFilter<"Lesson"> | Date | string
 }
@@ -221,7 +293,16 @@ export type LessonWhereInput = {
 export type LessonOrderByWithRelationInput = {
   id?: Prisma.SortOrder
   theme?: Prisma.SortOrder
+  subject?: Prisma.SortOrder
   course?: Prisma.SortOrder
+  duration?: Prisma.SortOrder
+  rationale?: Prisma.SortOrder
+  objectives?: Prisma.SortOrder
+  activities?: Prisma.SortOrder
+  resources?: Prisma.SortOrder
+  assessment?: Prisma.SortOrder
+  notes?: Prisma.SortOrder
+  status?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   updatedAt?: Prisma.SortOrder
 }
@@ -232,7 +313,16 @@ export type LessonWhereUniqueInput = Prisma.AtLeast<{
   OR?: Prisma.LessonWhereInput[]
   NOT?: Prisma.LessonWhereInput | Prisma.LessonWhereInput[]
   theme?: Prisma.StringFilter<"Lesson"> | string
+  subject?: Prisma.StringFilter<"Lesson"> | string
   course?: Prisma.StringFilter<"Lesson"> | string
+  duration?: Prisma.StringFilter<"Lesson"> | string
+  rationale?: Prisma.StringFilter<"Lesson"> | string
+  objectives?: Prisma.StringFilter<"Lesson"> | string
+  activities?: Prisma.StringFilter<"Lesson"> | string
+  resources?: Prisma.StringFilter<"Lesson"> | string
+  assessment?: Prisma.StringFilter<"Lesson"> | string
+  notes?: Prisma.StringFilter<"Lesson"> | string
+  status?: Prisma.StringFilter<"Lesson"> | string
   createdAt?: Prisma.DateTimeFilter<"Lesson"> | Date | string
   updatedAt?: Prisma.DateTimeFilter<"Lesson"> | Date | string
 }, "id">
@@ -240,7 +330,16 @@ export type LessonWhereUniqueInput = Prisma.AtLeast<{
 export type LessonOrderByWithAggregationInput = {
   id?: Prisma.SortOrder
   theme?: Prisma.SortOrder
+  subject?: Prisma.SortOrder
   course?: Prisma.SortOrder
+  duration?: Prisma.SortOrder
+  rationale?: Prisma.SortOrder
+  objectives?: Prisma.SortOrder
+  activities?: Prisma.SortOrder
+  resources?: Prisma.SortOrder
+  assessment?: Prisma.SortOrder
+  notes?: Prisma.SortOrder
+  status?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   updatedAt?: Prisma.SortOrder
   _count?: Prisma.LessonCountOrderByAggregateInput
@@ -256,14 +355,32 @@ export type LessonScalarWhereWithAggregatesInput = {
   NOT?: Prisma.LessonScalarWhereWithAggregatesInput | Prisma.LessonScalarWhereWithAggregatesInput[]
   id?: Prisma.IntWithAggregatesFilter<"Lesson"> | number
   theme?: Prisma.StringWithAggregatesFilter<"Lesson"> | string
+  subject?: Prisma.StringWithAggregatesFilter<"Lesson"> | string
   course?: Prisma.StringWithAggregatesFilter<"Lesson"> | string
+  duration?: Prisma.StringWithAggregatesFilter<"Lesson"> | string
+  rationale?: Prisma.StringWithAggregatesFilter<"Lesson"> | string
+  objectives?: Prisma.StringWithAggregatesFilter<"Lesson"> | string
+  activities?: Prisma.StringWithAggregatesFilter<"Lesson"> | string
+  resources?: Prisma.StringWithAggregatesFilter<"Lesson"> | string
+  assessment?: Prisma.StringWithAggregatesFilter<"Lesson"> | string
+  notes?: Prisma.StringWithAggregatesFilter<"Lesson"> | string
+  status?: Prisma.StringWithAggregatesFilter<"Lesson"> | string
   createdAt?: Prisma.DateTimeWithAggregatesFilter<"Lesson"> | Date | string
   updatedAt?: Prisma.DateTimeWithAggregatesFilter<"Lesson"> | Date | string
 }
 
 export type LessonCreateInput = {
   theme: string
+  subject: string
   course: string
+  duration: string
+  rationale: string
+  objectives: string
+  activities: string
+  resources: string
+  assessment: string
+  notes: string
+  status?: string
   createdAt?: Date | string
   updatedAt?: Date | string
 }
@@ -271,14 +388,32 @@ export type LessonCreateInput = {
 export type LessonUncheckedCreateInput = {
   id?: number
   theme: string
+  subject: string
   course: string
+  duration: string
+  rationale: string
+  objectives: string
+  activities: string
+  resources: string
+  assessment: string
+  notes: string
+  status?: string
   createdAt?: Date | string
   updatedAt?: Date | string
 }
 
 export type LessonUpdateInput = {
   theme?: Prisma.StringFieldUpdateOperationsInput | string
+  subject?: Prisma.StringFieldUpdateOperationsInput | string
   course?: Prisma.StringFieldUpdateOperationsInput | string
+  duration?: Prisma.StringFieldUpdateOperationsInput | string
+  rationale?: Prisma.StringFieldUpdateOperationsInput | string
+  objectives?: Prisma.StringFieldUpdateOperationsInput | string
+  activities?: Prisma.StringFieldUpdateOperationsInput | string
+  resources?: Prisma.StringFieldUpdateOperationsInput | string
+  assessment?: Prisma.StringFieldUpdateOperationsInput | string
+  notes?: Prisma.StringFieldUpdateOperationsInput | string
+  status?: Prisma.StringFieldUpdateOperationsInput | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
@@ -286,7 +421,16 @@ export type LessonUpdateInput = {
 export type LessonUncheckedUpdateInput = {
   id?: Prisma.IntFieldUpdateOperationsInput | number
   theme?: Prisma.StringFieldUpdateOperationsInput | string
+  subject?: Prisma.StringFieldUpdateOperationsInput | string
   course?: Prisma.StringFieldUpdateOperationsInput | string
+  duration?: Prisma.StringFieldUpdateOperationsInput | string
+  rationale?: Prisma.StringFieldUpdateOperationsInput | string
+  objectives?: Prisma.StringFieldUpdateOperationsInput | string
+  activities?: Prisma.StringFieldUpdateOperationsInput | string
+  resources?: Prisma.StringFieldUpdateOperationsInput | string
+  assessment?: Prisma.StringFieldUpdateOperationsInput | string
+  notes?: Prisma.StringFieldUpdateOperationsInput | string
+  status?: Prisma.StringFieldUpdateOperationsInput | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
@@ -294,14 +438,32 @@ export type LessonUncheckedUpdateInput = {
 export type LessonCreateManyInput = {
   id?: number
   theme: string
+  subject: string
   course: string
+  duration: string
+  rationale: string
+  objectives: string
+  activities: string
+  resources: string
+  assessment: string
+  notes: string
+  status?: string
   createdAt?: Date | string
   updatedAt?: Date | string
 }
 
 export type LessonUpdateManyMutationInput = {
   theme?: Prisma.StringFieldUpdateOperationsInput | string
+  subject?: Prisma.StringFieldUpdateOperationsInput | string
   course?: Prisma.StringFieldUpdateOperationsInput | string
+  duration?: Prisma.StringFieldUpdateOperationsInput | string
+  rationale?: Prisma.StringFieldUpdateOperationsInput | string
+  objectives?: Prisma.StringFieldUpdateOperationsInput | string
+  activities?: Prisma.StringFieldUpdateOperationsInput | string
+  resources?: Prisma.StringFieldUpdateOperationsInput | string
+  assessment?: Prisma.StringFieldUpdateOperationsInput | string
+  notes?: Prisma.StringFieldUpdateOperationsInput | string
+  status?: Prisma.StringFieldUpdateOperationsInput | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
@@ -309,7 +471,16 @@ export type LessonUpdateManyMutationInput = {
 export type LessonUncheckedUpdateManyInput = {
   id?: Prisma.IntFieldUpdateOperationsInput | number
   theme?: Prisma.StringFieldUpdateOperationsInput | string
+  subject?: Prisma.StringFieldUpdateOperationsInput | string
   course?: Prisma.StringFieldUpdateOperationsInput | string
+  duration?: Prisma.StringFieldUpdateOperationsInput | string
+  rationale?: Prisma.StringFieldUpdateOperationsInput | string
+  objectives?: Prisma.StringFieldUpdateOperationsInput | string
+  activities?: Prisma.StringFieldUpdateOperationsInput | string
+  resources?: Prisma.StringFieldUpdateOperationsInput | string
+  assessment?: Prisma.StringFieldUpdateOperationsInput | string
+  notes?: Prisma.StringFieldUpdateOperationsInput | string
+  status?: Prisma.StringFieldUpdateOperationsInput | string
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
@@ -317,7 +488,16 @@ export type LessonUncheckedUpdateManyInput = {
 export type LessonCountOrderByAggregateInput = {
   id?: Prisma.SortOrder
   theme?: Prisma.SortOrder
+  subject?: Prisma.SortOrder
   course?: Prisma.SortOrder
+  duration?: Prisma.SortOrder
+  rationale?: Prisma.SortOrder
+  objectives?: Prisma.SortOrder
+  activities?: Prisma.SortOrder
+  resources?: Prisma.SortOrder
+  assessment?: Prisma.SortOrder
+  notes?: Prisma.SortOrder
+  status?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   updatedAt?: Prisma.SortOrder
 }
@@ -329,7 +509,16 @@ export type LessonAvgOrderByAggregateInput = {
 export type LessonMaxOrderByAggregateInput = {
   id?: Prisma.SortOrder
   theme?: Prisma.SortOrder
+  subject?: Prisma.SortOrder
   course?: Prisma.SortOrder
+  duration?: Prisma.SortOrder
+  rationale?: Prisma.SortOrder
+  objectives?: Prisma.SortOrder
+  activities?: Prisma.SortOrder
+  resources?: Prisma.SortOrder
+  assessment?: Prisma.SortOrder
+  notes?: Prisma.SortOrder
+  status?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   updatedAt?: Prisma.SortOrder
 }
@@ -337,7 +526,16 @@ export type LessonMaxOrderByAggregateInput = {
 export type LessonMinOrderByAggregateInput = {
   id?: Prisma.SortOrder
   theme?: Prisma.SortOrder
+  subject?: Prisma.SortOrder
   course?: Prisma.SortOrder
+  duration?: Prisma.SortOrder
+  rationale?: Prisma.SortOrder
+  objectives?: Prisma.SortOrder
+  activities?: Prisma.SortOrder
+  resources?: Prisma.SortOrder
+  assessment?: Prisma.SortOrder
+  notes?: Prisma.SortOrder
+  status?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   updatedAt?: Prisma.SortOrder
 }
@@ -367,7 +565,16 @@ export type IntFieldUpdateOperationsInput = {
 export type LessonSelect<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetSelect<{
   id?: boolean
   theme?: boolean
+  subject?: boolean
   course?: boolean
+  duration?: boolean
+  rationale?: boolean
+  objectives?: boolean
+  activities?: boolean
+  resources?: boolean
+  assessment?: boolean
+  notes?: boolean
+  status?: boolean
   createdAt?: boolean
   updatedAt?: boolean
 }, ExtArgs["result"]["lesson"]>
@@ -375,7 +582,16 @@ export type LessonSelect<ExtArgs extends runtime.Types.Extensions.InternalArgs =
 export type LessonSelectCreateManyAndReturn<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetSelect<{
   id?: boolean
   theme?: boolean
+  subject?: boolean
   course?: boolean
+  duration?: boolean
+  rationale?: boolean
+  objectives?: boolean
+  activities?: boolean
+  resources?: boolean
+  assessment?: boolean
+  notes?: boolean
+  status?: boolean
   createdAt?: boolean
   updatedAt?: boolean
 }, ExtArgs["result"]["lesson"]>
@@ -383,7 +599,16 @@ export type LessonSelectCreateManyAndReturn<ExtArgs extends runtime.Types.Extens
 export type LessonSelectUpdateManyAndReturn<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetSelect<{
   id?: boolean
   theme?: boolean
+  subject?: boolean
   course?: boolean
+  duration?: boolean
+  rationale?: boolean
+  objectives?: boolean
+  activities?: boolean
+  resources?: boolean
+  assessment?: boolean
+  notes?: boolean
+  status?: boolean
   createdAt?: boolean
   updatedAt?: boolean
 }, ExtArgs["result"]["lesson"]>
@@ -391,12 +616,21 @@ export type LessonSelectUpdateManyAndReturn<ExtArgs extends runtime.Types.Extens
 export type LessonSelectScalar = {
   id?: boolean
   theme?: boolean
+  subject?: boolean
   course?: boolean
+  duration?: boolean
+  rationale?: boolean
+  objectives?: boolean
+  activities?: boolean
+  resources?: boolean
+  assessment?: boolean
+  notes?: boolean
+  status?: boolean
   createdAt?: boolean
   updatedAt?: boolean
 }
 
-export type LessonOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "theme" | "course" | "createdAt" | "updatedAt", ExtArgs["result"]["lesson"]>
+export type LessonOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "theme" | "subject" | "course" | "duration" | "rationale" | "objectives" | "activities" | "resources" | "assessment" | "notes" | "status" | "createdAt" | "updatedAt", ExtArgs["result"]["lesson"]>
 
 export type $LessonPayload<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
   name: "Lesson"
@@ -404,7 +638,16 @@ export type $LessonPayload<ExtArgs extends runtime.Types.Extensions.InternalArgs
   scalars: runtime.Types.Extensions.GetPayloadResult<{
     id: number
     theme: string
+    subject: string
     course: string
+    duration: string
+    rationale: string
+    objectives: string
+    activities: string
+    resources: string
+    assessment: string
+    notes: string
+    status: string
     createdAt: Date
     updatedAt: Date
   }, ExtArgs["result"]["lesson"]>
@@ -832,7 +1075,16 @@ export interface Prisma__LessonClient<T, Null = never, ExtArgs extends runtime.T
 export interface LessonFieldRefs {
   readonly id: Prisma.FieldRef<"Lesson", 'Int'>
   readonly theme: Prisma.FieldRef<"Lesson", 'String'>
+  readonly subject: Prisma.FieldRef<"Lesson", 'String'>
   readonly course: Prisma.FieldRef<"Lesson", 'String'>
+  readonly duration: Prisma.FieldRef<"Lesson", 'String'>
+  readonly rationale: Prisma.FieldRef<"Lesson", 'String'>
+  readonly objectives: Prisma.FieldRef<"Lesson", 'String'>
+  readonly activities: Prisma.FieldRef<"Lesson", 'String'>
+  readonly resources: Prisma.FieldRef<"Lesson", 'String'>
+  readonly assessment: Prisma.FieldRef<"Lesson", 'String'>
+  readonly notes: Prisma.FieldRef<"Lesson", 'String'>
+  readonly status: Prisma.FieldRef<"Lesson", 'String'>
   readonly createdAt: Prisma.FieldRef<"Lesson", 'DateTime'>
   readonly updatedAt: Prisma.FieldRef<"Lesson", 'DateTime'>
 }
